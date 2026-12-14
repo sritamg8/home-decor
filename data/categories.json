@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Wall Decor",
+    "image": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=80",
+    "alt": "Curated gallery wall with framed minimalist artwork in a warm living room"
+  },
+  {
+    "name": "Lighting",
+    "image": "https://images.unsplash.com/photo-1557729292-f97e48e056ef?auto=format&fit=crop&w=700&q=80",
+    "alt": "Warm-toned bedside and living room table lamp casting soft ambient light"
+  },
+  {
+    "name": "Decorative Items",
+    "image": "https://images.unsplash.com/photo-1767039770798-89ed11c842d6?auto=format&fit=crop&w=700&q=80",
+    "alt": "Handcrafted earthenware and ceramic vases arranged on a wooden display"
+  },
+  {
+    "name": "Wall Clocks",
+    "image": "https://images.unsplash.com/photo-1653854778576-34a0ca803f6b?auto=format&fit=crop&w=700&q=80",
+    "alt": "Classic decorative wall clock and accent mirror styled on a warm wall"
+  },
+  {
+    "name": "Artificial Flowers",
+    "image": "https://images.unsplash.com/photo-1781875483636-a5db78e2978d?auto=format&fit=crop&w=700&q=80",
+    "alt": "Dried pampas grass and botanical stems arranged in a ceramic vase in sunlight"
+  },
+  {
+    "name": "Furniture",
+    "image": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=700&q=80",
+    "alt": "Solid wood and woven rattan sideboard styled in a calm living space"
+  },
+  {
+    "name": "Showpieces",
+    "image": "https://images.unsplash.com/photo-1537948756265-406a522f1a45?auto=format&fit=crop&w=700&q=80",
+    "alt": "Handcrafted terracotta and ceramic tabletop showpieces in warm light"
+  },
+  {
+    "name": "Home Accessories",
+    "image": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=700&q=80",
+    "alt": "Textured neutral cotton cushions and woven throw styled on a sofa"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "aangan-home-rayagada",
+  "version": "1.0.0",
+  "description": "Boutique home decor storefront and backend API for Aangan Home, Rayagada, Odisha.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/backend.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}

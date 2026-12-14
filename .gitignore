@@ -1,0 +1,18 @@
+# Dependencies & environment
+node_modules/
+.env
+.env.*
+
+# Runtime secrets, temp files & customer leads
+data/.session-secret
+data/*.tmp
+data/enquiries.json
+
+# User-uploaded product photos (keep folder structure via .gitkeep)
+images/uploads/*
+!images/uploads/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/

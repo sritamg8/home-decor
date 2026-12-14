@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Staff Portal | Aangan Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="admin-header">
+    <div class="admin-container admin-header-inner">
+      <div class="admin-brand">
+        <span class="admin-logo" id="admin-shop-name">Aangan Home</span>
+        <span class="admin-badge">Staff Portal</span>
+      </div>
+      <div class="admin-header-actions">
+        <a href="/" class="btn btn-outline btn-sm">View Storefront</a>
+        <button type="button" id="logout-btn" class="btn btn-dark btn-sm" hidden>Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-container admin-main">
+    <!-- PIN Login View -->
+    <section id="login-view" class="login-card">
+      <p class="eyebrow">Showroom Management</p>
+      <h1>Sign in to Admin Studio</h1>
+      <p class="muted">
+        Manage products, customer styling enquiries, reviews, and storefront settings. Default PIN: <code>rayagada2026</code>
+      </p>
+
+      <form id="login-form" class="stack-form">
+        <div class="field">
+          <label for="admin-pin">Admin PIN</label>
+          <input type="password" id="admin-pin" name="pin" placeholder="Enter showroom PIN" required autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn btn-dark" id="login-submit-btn">Unlock Studio</button>
+        <p id="login-error" class="status-text is-error" role="alert"></p>
+      </form>
+    </section>
+
+    <!-- Authenticated Dashboard View -->
+    <section id="dashboard-view" hidden>
+      <!-- Summary KPI Strip -->
+      <div class="kpi-grid">
+        <article class="kpi-card">
+          <span class="kpi-label">Catalogue Pieces</span>
+          <strong class="kpi-value" id="kpi-products">0</strong>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">New Enquiries</span>
+          <strong class="kpi-value" id="kpi-enquiries">0</strong>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Pending Reviews</span>
+          <strong class="kpi-value" id="kpi-pending-reviews">0</strong>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Approved Reviews</span>
+          <strong class="kpi-value" id="kpi-approved-reviews">0</strong>
+        </article>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <div class="tab-bar" role="tablist" aria-label="Admin sections">
+        <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="enquiries">Enquiries</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="products">Products</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="reviews">Reviews</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="settings">Shop Settings</button>
+      </div>
+
+      <p id="global-toast" class="toast" role="status" aria-live="polite" hidden></p>
+
+      <!-- TAB 1: ENQUIRIES -->
+      <section class="tab-panel" data-panel="enquiries">
+        <div class="panel-header">
+          <div>
+            <h2>Customer Styling &amp; Product Enquiries</h2>
+            <p class="muted">Leads captured from your website enquiry form.</p>
+          </div>
+          <button type="button" id="refresh-btn" class="btn btn-outline btn-sm">Refresh</button>
+        </div>
+        <div id="enquiries-list" class="card-stack"></div>
+      </section>
+
+      <!-- TAB 2: PRODUCTS CRUD -->
+      <section class="tab-panel" data-panel="products" hidden>
+        <div class="panel-header">
+          <div>
+            <h2>Catalogue Management</h2>
+            <p class="muted">Add new pieces, upload showroom photos, or update prices in ₹.</p>
+          </div>
+          <button type="button" id="new-product-btn" class="btn btn-dark btn-sm">+ Add Product</button>
+        </div>
+
+        <form id="product-form" class="editor-card" hidden>
+          <div class="editor-header">
+            <h3 id="product-form-title">Add New Product</h3>
+            <button type="button" id="cancel-product-btn" class="btn btn-outline btn-sm">Cancel</button>
+          </div>
+
+          <input type="hidden" id="prod-id">
+          <div class="grid-two">
+            <div class="field">
+              <label for="prod-name">Product Name *</label>
+              <input type="text" id="prod-name" required minlength="2" placeholder="e.g. Koraput Brass Lantern">
+            </div>
+            <div class="field">
+              <label for="prod-category">Category *</label>
+              <select id="prod-category" required></select>
+            </div>
+          </div>
+
+          <div class="grid-two">
+            <div class="field">
+              <label for="prod-price">Price (INR ₹) *</label>
+              <input type="number" id="prod-price" required min="1" max="500000" placeholder="e.g. 2499">
+            </div>
+            <div class="field">
+              <label for="prod-image-url">Image URL (or upload file below)</label>
+              <input type="text" id="prod-image-url" placeholder="https://images.unsplash.com/...">
+            </div>
+          </div>
+
+          <div class="grid-two">
+            <div class="field">
+              <label for="prod-image-file">Upload Product Photo (PNG/JPG/WebP, max 3 MB)</label>
+              <input type="file" id="prod-image-file" accept="image/png,image/jpeg,image/webp">
+            </div>
+            <div class="field">
+              <label for="prod-alt">Image Alt Text</label>
+              <input type="text" id="prod-alt" placeholder="Describe the piece for accessibility &amp; SEO">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="prod-desc">Short Description *</label>
+            <textarea id="prod-desc" rows="2" required minlength="8" placeholder="Materials, dimensions, or ideal room placement..."></textarea>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn btn-dark" id="save-product-btn">Save Product</button>
+            <span id="product-form-status" class="status-text"></span>
+          </div>
+        </form>
+
+        <div id="admin-products-grid" class="admin-product-grid"></div>
+      </section>
+
+      <!-- TAB 3: REVIEWS MODERATION -->
+      <section class="tab-panel" data-panel="reviews" hidden>
+        <div class="panel-header">
+          <div>
+            <h2>Customer Reviews Moderation</h2>
+            <p class="muted">Approve new customer stories before they appear on the homepage.</p>
+          </div>
+        </div>
+        <div id="admin-reviews-list" class="card-stack"></div>
+      </section>
+
+      <!-- TAB 4: SHOP SETTINGS -->
+      <section class="tab-panel" data-panel="settings" hidden>
+        <div class="panel-header">
+          <div>
+            <h2>Storefront Details &amp; Security</h2>
+            <p class="muted">Changes apply immediately across the public homepage and WhatsApp links.</p>
+          </div>
+        </div>
+
+        <form id="settings-form" class="editor-card">
+          <div class="grid-two">
+            <div class="field">
+              <label for="cfg-name">Shop Name *</label>
+              <input type="text" id="cfg-name" required minlength="2">
+            </div>
+            <div class="field">
+              <label for="cfg-tagline">Tagline *</label>
+              <input type="text" id="cfg-tagline" required>
+            </div>
+          </div>
+
+          <div class="grid-two">
+            <div class="field">
+              <label for="cfg-phone">Phone Display *</label>
+              <input type="text" id="cfg-phone" required>
+            </div>
+            <div class="field">
+              <label for="cfg-wa">WhatsApp Number (digits with country code, e.g. 919437000000) *</label>
+              <input type="text" id="cfg-wa" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="cfg-address">Showroom Address *</label>
+            <input type="text" id="cfg-address" required>
+          </div>
+
+          <div class="grid-two">
+            <div class="field">
+              <label for="cfg-hours-week">Weekday Hours</label>
+              <input type="text" id="cfg-hours-week">
+            </div>
+            <div class="field">
+              <label for="cfg-pin">Change Admin PIN (leave blank to keep current)</label>
+              <input type="password" id="cfg-pin" minlength="4" placeholder="New 4+ character PIN">
+            </div>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn btn-dark" id="save-settings-btn">Save Settings</button>
+            <span id="settings-status" class="status-text"></span>
+          </div>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <script src="admin.js" defer></script>
+</body>
+</html>

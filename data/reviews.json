@@ -1,0 +1,29 @@
+[
+    {
+        "id":  "rev-1",
+        "createdAt":  "2026-10-14T10:30:00.000Z",
+        "rating":  5,
+        "quote":  "We furnished our entire drawing room after our Griha Pravesh without having to travel to Bhubaneswar. Their brass table lamp and walnut mirror completely transformed our entrance.",
+        "author":  "Ananya \u0026 Rohit Mishra",
+        "location":  "Sai Priya Nagar, Rayagada",
+        "status":  "approved"
+    },
+    {
+        "id":  "rev-2",
+        "createdAt":  "2026-11-02T14:15:00.000Z",
+        "rating":  5,
+        "quote":  "Calm store, zero pushiness, and genuinely tasteful pieces. I sent a photo of my dining wall on WhatsApp and they helped pick the exact clock size and ceramic vase pair.",
+        "author":  "Priyadarshini Patnaik",
+        "location":  "New Colony, Rayagada",
+        "status":  "approved"
+    },
+    {
+        "id":  "rev-3",
+        "createdAt":  "2026-11-28T17:45:00.000Z",
+        "rating":  5,
+        "quote":  "My go-to place in town for wedding and housewarming gifts. Everything feels substantial and gift-ready, and local delivery to J.K. Pur arrived the very same evening.",
+        "author":  "Siddharth Mohanty",
+        "location":  "J.K. Pur, Rayagada",
+        "status":  "approved"
+    }
+]

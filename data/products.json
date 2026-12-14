@@ -1,0 +1,146 @@
+[
+    {
+        "image":  "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "kansa-arch-mirror",
+        "price":  4499,
+        "category":  "Wall Decor",
+        "description":  "Brushed brass-toned arched wall mirror that brings warm daylight into foyers and dressers.",
+        "name":  "Kansa Arch Wall Mirror",
+        "alt":  "Arched statement wall mirror styled above a wooden console"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "botanical-triptych",
+        "price":  2850,
+        "category":  "Wall Decor",
+        "description":  "Set of muted botanical art prints mounted in seasoned teakwood frames ready to hang.",
+        "name":  "Botanical Linen Framed Prints",
+        "alt":  "Framed minimalist wall prints arranged above a neutral sofa"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1557729292-f97e48e056ef?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "bastar-brass-lamp",
+        "price":  3299,
+        "category":  "Lighting",
+        "description":  "Aged antique-brass base topped with a breathable oatmeal cotton-linen drum shade.",
+        "name":  "Bastar Brass \u0026 Linen Table Lamp",
+        "alt":  "Table lamp with warm glowing shade on a living room side table"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1515263371158-a88d415ae686?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "cane-pendant-lantern",
+        "price":  2499,
+        "category":  "Lighting",
+        "description":  "Warm architectural pendant light designed for dining tables, reading nooks, and balconies.",
+        "name":  "Warm Glow Pendant Chandelier",
+        "alt":  "Warm indoor pendant lighting fixture illuminating a modern dining corner"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1767039770798-89ed11c842d6?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "fluted-amphora-vase",
+        "price":  1299,
+        "category":  "Decorative Items",
+        "description":  "Kiln-fired matte stoneware vase suited for entryway consoles, dining centres, and shelves.",
+        "name":  "Terracotta Fluted Amphora Vase",
+        "alt":  "Handcrafted matte ceramic and earthenware vases in earthy tones"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1537948756265-406a522f1a45?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "hammered-brass-urli",
+        "price":  1899,
+        "category":  "Decorative Items",
+        "description":  "Traditional handcrafted brass accent bowl for floating jasmine petals, marigolds, or tea-lights.",
+        "name":  "Hammered Brass Urli \u0026 Platter",
+        "alt":  "Warm artisan tabletop ceramics and decorative brass accents"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1786953835773-414f5ac806e7?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "walnut-brass-clock",
+        "price":  2199,
+        "category":  "Wall Clocks",
+        "description":  "Silent non-ticking quartz movement set into a smooth walnut frame with brushed brass hands.",
+        "name":  "Minimal Walnut \u0026 Brass Wall Clock",
+        "alt":  "Minimalist geometric wall clock mounted on a clean interior wall"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1653854778576-34a0ca803f6b?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "heritage-gallery-clock",
+        "price":  2750,
+        "category":  "Wall Clocks",
+        "description":  "Classic ivory dial with refined dark numerals crafted to anchor living and dining walls.",
+        "name":  "Heritage Manor Wall Clock",
+        "alt":  "Classic heritage-inspired wall clock styled with a framed mirror"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1781875483636-a5db78e2978d?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "pampas-ceramic-set",
+        "price":  1450,
+        "category":  "Artificial Flowers",
+        "description":  "Plume-soft natural-toned faux pampas stems paired with an artisan matte cream vessel.",
+        "name":  "Sun-Dried Pampas \u0026 Vase Set",
+        "alt":  "Natural beige pampas grass stems in a vase bathed in warm sunlight"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1756767236316-1e8196a67fd2?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "meadow-floral-bunch",
+        "price":  899,
+        "category":  "Artificial Flowers",
+        "description":  "Zero-maintenance dusty neutral botanical bunch styled for bedside tables and tall jars.",
+        "name":  "Ivory Meadow Dried Bouquet",
+        "alt":  "Soft dried floral arrangement styled in a quiet neutral room"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1624304314520-8acb626f91f9?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "sheesham-cane-sideboard",
+        "price":  12999,
+        "category":  "Furniture",
+        "description":  "Seasoned solid wood lounge piece with breathable woven cane panels for living corners.",
+        "name":  "Sheesham \u0026 Cane Accent Chair",
+        "alt":  "Handcrafted solid wood accent chair and side table in warm light"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "walnut-console-table",
+        "price":  7499,
+        "category":  "Furniture",
+        "description":  "Slim solid-wood hallway console crafted to hold lamps, brass trays, and house keys.",
+        "name":  "Fluted Walnut Entry Console",
+        "alt":  "Minimal wooden console table styled beneath a circular mirror"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1793788694924-113785597837?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "sculpted-arch-vase",
+        "price":  1750,
+        "category":  "Showpieces",
+        "description":  "Architectural ivory stoneware centerpiece that looks striking on bookshelves with or without stems.",
+        "name":  "Grid Ceramic Tabletop Sculpture",
+        "alt":  "Sculptural white grid ceramic vase showpiece with botanical stems"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1646592473989-68196513244e?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "neutral-horizon-decor",
+        "price":  1199,
+        "category":  "Showpieces",
+        "description":  "Compact heirloom-style tabletop accent suited for pooja shelves and coffee table trays.",
+        "name":  "Sandstone \u0026 Brass Horizon Accent",
+        "alt":  "Calm neutral living room shelf styled with sculptural showpieces"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "handloom-cushion-pair",
+        "price":  999,
+        "category":  "Home Accessories",
+        "description":  "Set of two 16x16 inch oatmeal and warm sand textured cotton covers with concealed zips.",
+        "name":  "Handloom Slub Cushion Set (Pair)",
+        "alt":  "Soft neutral woven throw pillows arranged on a warm sofa"
+    },
+    {
+        "image":  "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+        "id":  "linen-throw-candle",
+        "price":  599,
+        "category":  "Home Accessories",
+        "description":  "Hand-poured warm sandalwood soy candle in a reusable ceramic jar—a classic housewarming gift.",
+        "name":  "Sandalwood \u0026 Linen Corner Bundle",
+        "alt":  "Cozy bedroom corner styled with soft neutral linen bedding and accents"
+    }
+]
